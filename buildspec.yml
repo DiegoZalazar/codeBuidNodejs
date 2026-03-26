@@ -3,7 +3,7 @@ version: 0.2
 env:
   variables:
     AWS_REGION: "us-east-1"
-    ECR_REPO_NAME: "my-nodejs-app"
+    ECR_REPO_NAME: "nodejs-app"
 
 phases:
   pre_build:
